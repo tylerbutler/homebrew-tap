@@ -1,25 +1,25 @@
 class TrellisGleam < Formula
   desc "A workspace CLI for Gleam monorepos: task fan-out, introspection, and release orchestration derived entirely from gleam.toml"
   homepage "https://github.com/tylerbutler/trellis"
-  version "1.8.1"
+  version "1.8.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/tylerbutler/trellis/releases/download/v1.8.1/trellis-gleam-aarch64-apple-darwin.tar.xz"
-      sha256 "fe948bee4ac2a21e39d67df1a187105354bec9002c76e346c2cddd18c49485b5"
+      url "https://github.com/tylerbutler/trellis/releases/download/v1.8.2/trellis-gleam-aarch64-apple-darwin.tar.xz"
+      sha256 "3f7494e5775c47f9d36ff742cab52e18bcae15be590420520058c35bafd42bfc"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/tylerbutler/trellis/releases/download/v1.8.1/trellis-gleam-x86_64-apple-darwin.tar.xz"
-      sha256 "3b492e0d72041c33ca34b909e6f0489a4de9bc5104fa4f50aad98db70eeff42c"
+      url "https://github.com/tylerbutler/trellis/releases/download/v1.8.2/trellis-gleam-x86_64-apple-darwin.tar.xz"
+      sha256 "1db863e3eb7ab027a679a2655e9efbf0a27d567170708ee361c50bc13bf25d4f"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/tylerbutler/trellis/releases/download/v1.8.1/trellis-gleam-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "e3b3d2d0b00d07e51d74db02bfecf2952178d4f111094e7ad7392a4ac1214dac"
+      url "https://github.com/tylerbutler/trellis/releases/download/v1.8.2/trellis-gleam-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "16b128bfbdcd19ebe10469855c7a2076fdb934a4aff104f8fd5069bb44f33624"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/tylerbutler/trellis/releases/download/v1.8.1/trellis-gleam-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "f0bfa79d10782c1e368e7fb4d84798181092163f9573a7e8d97f49054a4a8223"
+      url "https://github.com/tylerbutler/trellis/releases/download/v1.8.2/trellis-gleam-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "c1558472913d472ffcbcf3de4ff7155873cfc0a40fd8d3bc44f9d81909d8c2ce"
     end
   end
   license "MIT"
